@@ -1,6 +1,6 @@
 Welcome to the CareerConnect wiki!
 
-CareerConnect is a web app that brings job seekers and recruiters together in one place. Job seekers make a profile, upload their resumes, search for jobs, apply and follow where each application stands. Recruiters post jobs, look at who applied, update each application's status and send a clear offer or rejection message, so nobody gets ghosted. We built it for SOEN 341 (Software Process) at Concordia, in Fall 2026, Lab FM.
+CareerConnect is a web app for job seekers and recruiters. Job seekers make a profile, upload their resumes, search for jobs, apply and follow where each application stands. Recruiters post jobs, look at who applied, update each application's status and send a clear offer or rejection message, so applicants don't get ghosted. We built it for SOEN 341 (Software Process) at Concordia, in Fall 2026, Lab FM.
 
 ## Pages
 

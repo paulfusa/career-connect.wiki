@@ -3,7 +3,7 @@
 
 ## What this sprint was about
 
-In Sprint 3 we finished the main features that were left: the recruiter dashboard, a history and stats page for job seekers, and notifications. We also started our generative AI feature, which was planned to take until Sprint 4 but ended up done this sprint. Every new story got unit tests that run in CI and two acceptance tests, like in Sprint 2.
+In Sprint 3 we finished the main features that were left: the recruiter dashboard, a history and stats page for job seekers, and notifications. We also started our generative AI feature, which we planned to finish in Sprint 4 but got done early. Every new story got unit tests that run in CI and two acceptance tests, like in Sprint 2.
 
 ## Required features
 

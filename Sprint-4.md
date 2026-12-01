@@ -3,7 +3,7 @@
 
 ## What this sprint was about
 
-Sprint 4 was our last sprint, so it was mostly about quality: unit tests for all our code, a full CI/CD pipeline, static analysis, reviewing each other's pull requests, and cleaning up the repo with written coding standards. The one big feature left was AI job matching, since we needed two AI features and only had one. We also picked a few stories of our own. We showed them to the TA during the labs, and he confirmed by email that they're fine.
+Sprint 4 was our last sprint, so it was mostly about quality. We added unit tests for all our code, a full CI/CD pipeline and static analysis, reviewed each other's pull requests, and cleaned up the repo and wrote down our coding standards. The one big feature left was AI job matching, since we needed two AI features and only had one. We also picked a few stories of our own. We showed them to the TA during the labs, and he confirmed by email that they're fine.
 
 ## Required work
 
@@ -35,7 +35,7 @@ We dropped US-18 (recruiter verification) so we wouldn't have to add more tables
 
 - Maher fixed the dashboard still listing applicants from archived postings (#243), then cleaned up the UI and the phone layout, made it possible to delete a company with no jobs, added formatting to job descriptions, and fixed the company logos (#257).
 - Kimia added All, Unread and Reminders filters to the notification inbox (#265).
-- Mohamad fixed a security hole where users could change their own role (#207).
+- Mohamad fixed a bug that let users change their own role (#207).
 
 ## Quality and process
 

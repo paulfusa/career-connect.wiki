@@ -3,7 +3,7 @@
 
 ## What this sprint was about
 
-In Sprint 2 we built the features everything else depends on: resumes, job search and job details, and applying for jobs with status tracking. We also started on the recruiter side, wrote acceptance tests for every Sprint 1 and Sprint 2 story, and set up a CI pipeline that checks every pull request. At our October 1 and October 8 meetings we agreed to do the required features first, since the others build on them.
+In Sprint 2 we built the features that everything else needed: resumes, job search and job details, and applying for jobs with status tracking. We also started on the recruiter side, wrote acceptance tests for every Sprint 1 and Sprint 2 story, and set up a CI pipeline that checks every pull request. At our October 1 and October 8 meetings we agreed to do the required features first, since the others build on them.
 
 ## Required features
 
@@ -23,7 +23,7 @@ In Sprint 2 we built the features everything else depends on: resumes, job searc
 - **US-15: Applying for a job** (Mohamad built the application table, Maher built the rest). Job seekers apply with one of their resumes and can withdraw before the deadline, and recruiters see who applied.
 - **US-20: Application status tracking** (Kimia). Recruiters can mark an application Under Review or Interview, and job seekers see every status on My Applications.
 - **US-07: Company profiles** (Maher), shown on each recruiter's postings.
-- **US-03: Outcome messages** (Mohamad). Offers and rejections come with the recruiter's reasons and next steps, so applicants aren't left guessing.
+- **US-03: Outcome messages** (Mohamad). Offers and rejections come with the recruiter's reasons and next steps, so applicants know where they stand.
 
 ## Other work
 

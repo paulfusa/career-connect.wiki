@@ -3,7 +3,7 @@
 
 ## What this sprint was about
 
-Sprint 1 was about getting the project off the ground. We set up the repo and our tech stack (SvelteKit, PostgreSQL on Supabase with Drizzle, and Better Auth), agreed on what CareerConnect should do and who it's for, and wrote our first user stories. We also had to have at least two working features to demo by the end of the sprint. We started with accounts and profiles, since every other feature needs a logged-in user.
+Sprint 1 was about getting the project started. We set up the repo and our tech stack (SvelteKit, PostgreSQL on Supabase with Drizzle, and Better Auth), agreed on what CareerConnect should do and who it's for, and wrote our first user stories. We also had to have at least two working features to demo by the end of the sprint. We started with accounts and profiles, since every other feature needs a logged-in user.
 
 ## What we built
 
